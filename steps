@@ -1,0 +1,35 @@
+PC 2
+2 Laptop 2
+3 WRT300N 2
+
+Step 2- Connect both WRT300N Routers with copper cross-over -
+cable &gt; Ethernet
+
+Step 3- Open Router0 -&gt; GUI (tab) -&gt; Administartion (tab) under
+that in Remote Management make it as -&gt;Enable and then click on
+save the settings (button)
+
+Step 4 - In Router0 -&gt; GUI (tab) -&gt; Wireless (tab) -&gt; Wireless
+Security (tab) -&gt; in that Security Mode: WPA2 Personal
+Encryption : AES
+Passphrase : 12345678 -&gt; save the settings
+
+Step 5- In Router0 -&gt; GUI (tab) -&gt;Wireless (tab)-&gt; Basic Wireless
+Settings in that -&gt; Network Name - CS1 and then save settings
+
+ Exactly these same process do it for Router2 and as need to
+change the password - 123456789
+ Router 1
+
+Step 6- Open PC0 -&gt; in the physical(tab) view - off the switch and
+remove these PT-HOST-NM1-CE
+And add the WMP300N and then start the switch again.
+
+Do these exact same process for PC1, Laptop 1, and Laptop2
+
+Step 7- Open the PC0 - &gt; Desktop -&gt; PC Wireless -&gt; Connect (tab)
+-&gt; select on CS1 -&gt; connect (button) -
+Add passphrase(key) -12345678
+
+Selecting on CS1 as the router0 is given CS1 and to connect
+PC0 and Laptop0 with it.
